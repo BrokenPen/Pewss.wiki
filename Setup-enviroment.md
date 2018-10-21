@@ -23,7 +23,7 @@ apt install git
 `cd ~`
 
 `git clone https://github.com/BrokenPen/Pewss`
-cd Pewss
+cd ~/Pewss
 mkdir Server/MongoDB 
 mkdir mongodLogs
 touch mongodLogs/logs
@@ -31,6 +31,7 @@ touch mongodLogs/logs
 # 
 apt install redis-server
 npm i webpack
+cd ~/Pewss
 ./scripts/build.sh
 
 
