@@ -28,3 +28,9 @@ mkdir Server/MongoDB
 mkdir mongodLogs
 touch mongodLogs/logs
 
+# 
+apt install redis-server
+npm i webpack
+./scripts/build.sh
+
+
