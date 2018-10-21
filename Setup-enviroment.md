@@ -23,4 +23,8 @@ apt install git
 `cd ~`
 
 `git clone https://github.com/BrokenPen/Pewss`
+cd Pewss
+mkdir Server/MongoDB 
+mkdir mongodLogs
+touch mongodLogs/logs
 
