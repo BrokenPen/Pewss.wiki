@@ -31,6 +31,7 @@ touch mongodLogs/logs
 # 
 apt install redis-server
 npm i webpack
+npm i dpro
 cd ~/Pewss
 ./scripts/build.sh
 
