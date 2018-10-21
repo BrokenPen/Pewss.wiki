@@ -20,19 +20,11 @@ follow the instruction in https://docs.mongodb.com/manual/tutorial/install-mongo
 apt install git
 
 # Clone the project 
-`cd ~`
-
 `git clone https://github.com/BrokenPen/Pewss`
-cd ~/Pewss
-mkdir Server/MongoDB 
-mkdir mongodLogs
-touch mongodLogs/logs
+
 
 # 
 apt install redis-server
-npm i webpack
-npm i dpro
-cd ~/Pewss
-./scripts/build.sh
+
 
 
