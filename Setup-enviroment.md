@@ -16,6 +16,9 @@ follow the instruction in https://docs.mongodb.com/manual/tutorial/install-mongo
 
 `sudo apt-get install -y nodejs`
 
+# install git
+apt install git
+
 # Clone the project 
 `cd ~`
 
